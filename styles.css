@@ -380,22 +380,43 @@ footer a:hover {
 /* ========================
    Responsive
    ======================== */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        padding: 16px 0 8px;
+    }
+
+    .navbar-collapse .btn {
+        margin-top: 12px;
+        width: 100%;
+        text-align: center;
+    }
+}
+
 @media (max-width: 767.98px) {
     .hero {
-        min-height: 70vh;
+        min-height: auto;
+        padding: 60px 0 50px;
         text-align: center;
     }
 
     .hero h1 {
-        font-size: 2rem;
+        font-size: 1.8rem;
+    }
+
+    .hero .lead {
+        font-size: 1rem;
     }
 
     .hero .d-flex {
         justify-content: center;
     }
 
+    .hero .btn-lg {
+        width: 100%;
+    }
+
     .stat-number {
-        font-size: 1.8rem;
+        font-size: 1.6rem;
     }
 
     .page-header {
@@ -403,29 +424,105 @@ footer a:hover {
     }
 
     .page-header h1 {
-        font-size: 1.8rem;
+        font-size: 1.6rem;
+    }
+
+    .page-header .lead {
+        font-size: 0.95rem;
+    }
+
+    .feature-card .card-body {
+        padding: 20px 16px !important;
+    }
+
+    .clients-row .col-4 {
+        padding: 4px;
+    }
+
+    .client-logo {
+        padding: 10px 14px;
+        font-size: 0.9rem;
+    }
+
+    .cta-section h2 {
+        font-size: 1.4rem;
     }
 
     .timeline {
         padding-left: 20px;
     }
 
+    .timeline-content p {
+        font-size: 0.85rem;
+    }
+
+    .team-avatar {
+        width: 80px;
+        height: 80px;
+    }
+
+    .team-avatar i {
+        font-size: 2rem;
+    }
+
     .map-placeholder {
         height: 200px;
+    }
+
+    .contact-info-item {
+        padding-left: 0;
     }
 }
 
 @media (max-width: 575.98px) {
-    .hero h1 {
-        font-size: 1.6rem;
+    body {
+        padding-top: 50px;
     }
 
-    .hero .lead {
-        font-size: 1rem;
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero .gap-3 {
+        gap: 8px !important;
     }
 
     .btn-lg {
-        padding: 10px 24px;
-        font-size: 0.95rem;
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .stat-number {
+        font-size: 1.4rem;
+    }
+
+    .course-cover {
+        height: 120px;
+    }
+
+    .page-header {
+        padding: 50px 0 24px;
+    }
+
+    .page-header h1 {
+        font-size: 1.3rem;
+    }
+
+    section.py-5 {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+    }
+
+    h2.fw-bold {
+        font-size: 1.3rem;
+    }
+
+    .social-link {
+        width: 40px;
+        height: 40px;
     }
 }
