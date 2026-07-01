@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — LearnHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+            <i class="bi bi-mortarboard-fill me-2"></i>LearnHub
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                <li class="nav-item"><a class="nav-link" href="courses.html">Курсы</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">О нас</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">Контакты</a></li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline-light ms-lg-3">Попробовать</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1 class="fw-bold">Свяжитесь с нами</h1>
+        <p class="lead mb-0">Обсудим ваш проект и подберём решение</p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5">
+            <!-- Form -->
+            <div class="col-lg-7">
+                <h3 class="fw-bold mb-4">Оставить заявку</h3>
+                <form id="contactForm" novalidate>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Имя *</label>
+                            <input type="text" class="form-control" id="name" required>
+                            <div class="invalid-feedback">Введите имя</div>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Компания</label>
+                            <input type="text" class="form-control" id="company">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Email *</label>
+                            <input type="email" class="form-control" id="email" required>
+                            <div class="invalid-feedback">Введите корректный email</div>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Телефон</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="+7 (___) ___-__-__">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Тема</label>
+                            <select class="form-select" id="subject">
+                                <option value="">Выберите тему</option>
+                                <option>Внедрение LMS</option>
+                                <option>Разработка курсов</option>
+                                <option>Мобильное приложение</option>
+                                <option>Техническая поддержка</option>
+                                <option>Другое</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Сообщение *</label>
+                            <textarea class="form-control" id="message" rows="5" required placeholder="Расскажите о вашем проекте..."></textarea>
+                            <div class="invalid-feedback">Введите сообщение</div>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="agree" required>
+                                <label class="form-check-label small text-muted" for="agree">
+                                    Согласен на обработку персональных данных *
+                                </label>
+                                <div class="invalid-feedback">Необходимо согласие</div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary btn-lg">Отправить заявку</button>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Success message -->
+                <div class="alert alert-success d-none mt-4" id="successMsg">
+                    <i class="bi bi-check-circle me-2"></i>
+                    Спасибо! Ваша заявка отправлена. Мы свяжемся с вами в течение рабочего дня.
+                </div>
+            </div>
+
+            <!-- Info -->
+            <div class="col-lg-5">
+                <h3 class="fw-bold mb-4">Контактная информация</h3>
+
+                <div class="contact-info-item mb-4">
+                    <div class="d-flex align-items-start">
+                        <div class="contact-icon me-3">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-1">Адрес</h6>
+                            <p class="text-muted mb-0">Санкт-Петербург,<br>ул. Ворошилова, д. 2</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-info-item mb-4">
+                    <div class="d-flex align-items-start">
+                        <div class="contact-icon me-3">
+                            <i class="bi bi-envelope-fill"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-1">Email</h6>
+                            <p class="text-muted mb-0">info@learnhub.ru</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-info-item mb-4">
+                    <div class="d-flex align-items-start">
+                        <div class="contact-icon me-3">
+                            <i class="bi bi-telephone-fill"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-1">Телефон</h6>
+                            <p class="text-muted mb-0">+7 (812) 123-45-67</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-info-item mb-4">
+                    <div class="d-flex align-items-start">
+                        <div class="contact-icon me-3">
+                            <i class="bi bi-clock-fill"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-1">Режим работы</h6>
+                            <p class="text-muted mb-0">Пн-Пт: 10:00 — 19:00<br>Сб-Вс: выходной</p>
+                        </div>
+                    </div>
+                </div>
+
+                <hr>
+
+                <h6 class="mb-3">Мы в соцсетях</h6>
+                <div class="d-flex gap-3">
+                    <a href="#" class="social-link"><i class="bi bi-telegram"></i></a>
+                    <a href="#" class="social-link"><i class="bi bi-github"></i></a>
+                    <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map placeholder -->
+<section class="map-section">
+    <div class="map-placeholder d-flex align-items-center justify-content-center">
+        <div class="text-center text-muted">
+            <i class="bi bi-map display-4"></i>
+            <p class="mt-2">Карта загружается...</p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-4">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p class="mb-0">&copy; 2026 LearnHub. Все права защищены.</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <a href="#" class="text-white-50 me-3"><i class="bi bi-telegram"></i></a>
+                <a href="#" class="text-white-50 me-3"><i class="bi bi-envelope"></i></a>
+                <a href="#" class="text-white-50"><i class="bi bi-github"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
